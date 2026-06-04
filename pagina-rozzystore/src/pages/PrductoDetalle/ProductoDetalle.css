@@ -1,0 +1,184 @@
+.detalle-container {
+  padding: 20px;
+  text-align: center;
+}
+
+/* TITULO */
+.titulo {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* IMAGEN PRINCIPAL */
+.imagen-principal {
+  
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+/* PRECIO */
+.precio {
+  font-size: 20px;
+  font-weight: bold;
+  color: #965772;
+}
+
+/* REFERENCIA */
+.referencia {
+  font-size: 14px;
+  color: #666;
+}
+
+/* SUBTITULO */
+.subtitulo {
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+/* CONTENEDOR COLORES */
+.colores {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* MINI IMÁGENES */
+.color-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+/* HOVER */
+.color-img:hover {
+  transform: scale(1.05);
+}
+
+/* ACTIVO */
+.color-img.activo {
+  border: 3px solid #a45c85;
+}
+
+/* CARGANDO */
+.cargando {
+  margin-top: 50px;
+  text-align: center;
+  font-size: 18px;
+}
+
+/* TALLAS */
+.tallas {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.talla-btn {
+  padding: 8px 14px;
+  border: 2px solid #ddd;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.talla-btn:hover {
+  border-color: #a45c85;
+}
+
+.talla-btn.activa {
+  background: #a45c85;
+  color: white;
+  border-color: #a45c85;
+}
+
+.talla-btn:disabled {
+  background: #eee;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.btn-carrito {
+  margin: 20px 20px 20px 20px;
+  padding: 10px 18px;
+  background: #ffffff;
+  color: #a45c85;
+  border: 2px solid #ad829a;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-carrito:hover {
+  background: #7f4c63;
+  color: white;
+}
+
+.sin-stock {
+  background: #eee;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.btn-favorito {
+  margin: 10px;
+  padding: 10px 18px;
+  background: white;
+  border: 2px solid #ad829a;
+  color: #a45c85;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.btn-favorito:hover {
+  background: #7f4c63;
+  color: white;
+}
+
+/* ── Precio con oferta ── */
+.precio-oferta-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin: 10px 0;
+}
+
+.precio-original-tachado {
+  font-size: 15px;
+  color: #bbb;
+  text-decoration: line-through;
+}
+
+.precio-con-descuento {
+  font-size: 26px;
+  font-weight: 800;
+  color: #d1345b;
+}
+
+.badge-descuento {
+  background: #d1345b;
+  color: white;
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.oferta-desc-label {
+  font-size: 13px;
+  color: #732f4e;
+  font-weight: 600;
+}

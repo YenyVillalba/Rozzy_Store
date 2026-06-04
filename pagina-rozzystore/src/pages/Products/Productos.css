@@ -1,0 +1,114 @@
+.productos-container {
+  min-height: 100vh;
+
+  padding: 10px 20px;
+  text-align: center;
+}
+
+.productos-titulo {
+  font-size: 2rem;
+  color: #997283;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.productos-titulo::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+.filtros-categorias {
+  margin: 10px 0 30px;
+}
+
+.categoria-btn {
+  background-color: #f3f3f3;
+  color: #997283;
+  border: 2px solid #997283;
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+  font-weight: bold;
+}
+
+.categoria-btn:hover {
+  background-color: #d1345b;
+  color: white;
+}
+
+.categoria-btn.activa {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.producto-card {
+  background-color: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+}
+
+.producto-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.producto-card h4 {
+  font-size: 1.1rem;
+  color: #333;
+  margin-top: 10px;
+}
+
+.precio {
+  color: #b92e4b;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 8px;
+}
+
+.btn-comprar {
+  margin-top: 12px;
+  background-color: #d1345b;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-comprar:hover {
+  background-color: #b92e4b;
+}
+
+.mensaje-no-resultados {
+  color: #999;
+  font-style: italic;
+  margin-top: 40px;
+}

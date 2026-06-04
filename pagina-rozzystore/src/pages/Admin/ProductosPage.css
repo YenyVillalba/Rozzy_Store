@@ -1,0 +1,172 @@
+/* ====== Layout general ====== */
+.productos-page {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+.productos-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.productos-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  color: #7f4c63;
+}
+
+/* ====== Estado (select estilizado) ====== */
+.estado-select {
+  border: none;
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Estados */
+.estado-select.pendiente {
+  background-color: #fcc76b; /* naranja */
+}
+
+.estado-select.en-proceso {
+  background-color: #b295f5; /* morado */
+}
+
+.estado-select.enviado {
+  background-color: #96baf3; /* azul */
+}
+
+.estado-select.entregado {
+  background-color: #69a893; /* verde */
+}
+
+/* ====== Botones ====== */
+.btn,
+.btn-agregar {
+  appearance: none;
+  border: 0;
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);               /* usa var(--rozzy-neutral-900) si la tienes */
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform .06s ease, box-shadow .2s ease, background .2s ease;
+  box-shadow: 0 6px 16px rgba(0,0,0,.08);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-agregar:hover {
+  background-color: #a45c85;
+}
+
+.btn:hover { transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn-primary {
+  background: #e91e63;               /* var(--rozzy-primary) */
+}
+.btn-primary:hover {
+  background: #d81b60;               /* var(--rozzy-primary-600) */
+}
+
+.btn-ghost {
+  background: #fff;
+  color: #111827;
+  border: 1px solid #e5e7eb;         /* gris claro */
+}
+.btn-ghost:hover {
+  background: #f9fafb;
+}
+
+.btn-danger {
+  background: #a45c85;               /* rojo */
+}
+.btn-danger:hover {
+  background: #a45c85;
+}
+
+/* ====== Tarjeta contenedora ====== */
+.productos-card {
+  background: #fff;                   /* var(--rozzy-bg) */
+  border: 1px solid #f3f4f6;
+  border-radius: 16px;
+  box-shadow: 0 10px 24px rgba(0,0,0,.06);
+  overflow: hidden;
+}
+
+/* ====== Tabla ====== */
+.tabla-wrap {
+  width: 100%;
+  overflow-x: auto;                   /* responsive */
+}
+
+.tabla-productos {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+}
+
+.tabla-productos thead th {
+  background: #fafafa;
+  color: #374151;
+  text-align: left;
+  font-weight: 700;
+  font-size: .92rem;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.tabla-productos tbody td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #111827;
+  font-size: .95rem;
+}
+
+.tabla-productos tbody tr:hover {
+  background: #fcfcfd;
+}
+
+/* Columna de acciones */
+.col-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ====== Estado vacío ====== */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6b7280;
+}
+.empty-state h4 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  color: #374151;
+}
+.empty-state p {
+  margin: 0 0 16px;
+}
+.empty-cta {
+  display: inline-flex;
+  margin-top: 6px;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  .productos-title { font-size: 1.35rem; }
+  .btn { padding: 9px 12px; border-radius: 10px; }
+  .col-acciones { gap: 6px; }
+}

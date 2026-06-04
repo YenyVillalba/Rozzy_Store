@@ -1,0 +1,257 @@
+/* ── Contenedor ── */
+.ofertas-container {
+  min-height: 100vh;
+  padding: 50px 24px 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ── Header ── */
+.ofertas-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.ofertas-header h2 {
+  font-size: 2rem;
+  color: #7f4c63;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.ofertas-subtitulo {
+  color: #999;
+  font-size: 1rem;
+}
+
+.ofertas-contador {
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 28px;
+  font-weight: 600;
+}
+
+/* ── Estado cargando / vacío ── */
+.ofertas-estado {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.ofertas-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f5c6d0;
+  border-top-color: #ac7e92;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 16px;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.ofertas-vacio span {
+  font-size: 56px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.ofertas-vacio h3 {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.ofertas-vacio p {
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.ofertas-btn-productos {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.ofertas-btn-productos:hover { background: #7f4c63; }
+
+/* ── Grid ── */
+.ofertas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+/* ── Tarjeta ── */
+.oferta-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.oferta-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(209,52,91,0.15);
+}
+
+/* ── Badge descuento ── */
+.oferta-badge-descuento {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 20px;
+  z-index: 1;
+  box-shadow: 0 2px 8px rgba(172,126,146,0.4);
+}
+
+/* ── Imagen ── */
+.oferta-img-wrap {
+  height: 220px;
+  overflow: hidden;
+  background: #f9f0f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.oferta-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.oferta-card:hover .oferta-img { transform: scale(1.05); }
+
+.oferta-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+}
+
+/* ── Info ── */
+.oferta-info {
+  padding: 16px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.oferta-descripcion {
+  font-size: 11px;
+  font-weight: 700;
+  color: #ac7e92;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.oferta-nombre {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ── Precios ── */
+.oferta-precios {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.oferta-precio-original {
+  font-size: 13px;
+  color: #bbb;
+  text-decoration: line-through;
+}
+
+.oferta-precio-nuevo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #7f4c63;
+}
+
+.oferta-ahorro {
+  font-size: 12px;
+  color: #22543d;
+  background: #f0fff4;
+  border-radius: 20px;
+  padding: 3px 10px;
+  font-weight: 600;
+  margin: 0;
+  align-self: flex-start;
+}
+
+/* ── Tiempo y vigencia ── */
+.oferta-tiempo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #e53e3e;
+  margin: 0;
+}
+
+.oferta-vigencia {
+  font-size: 11px;
+  color: #aaa;
+  margin: 0;
+}
+
+/* ── Botón ver ── */
+.oferta-btn-ver {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 8px;
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+}
+
+.oferta-btn-ver:hover { background: #7f4c63; }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .ofertas-header h2 { font-size: 1.6rem; }
+  .ofertas-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .oferta-img-wrap { height: 170px; }
+}
+
+@media (max-width: 480px) {
+  .ofertas-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,48 @@
+.reportes-container {
+  padding: 20px;
+}
+
+/* 🔹 Tarjetas */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px) scale(1.02);
+}
+
+.card span {
+  font-size: 1.5rem;
+}
+
+.card h4 {
+  margin: 8px 0 5px;
+  color: #6b7280;
+}
+
+.card p {
+  font-weight: bold;
+  color: #7f4c63;
+}
+
+/* 🔹 Detalle */
+.detalle {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}

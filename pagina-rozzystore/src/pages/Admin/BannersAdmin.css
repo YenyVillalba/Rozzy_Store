@@ -1,0 +1,174 @@
+.banners-admin-container {
+  padding: 30px;
+  background-color: #fdf6f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.banners-titulo {
+  font-size: 1.8rem;
+  color: #7f4c63;
+  margin-bottom: 24px;
+  font-weight: bold;
+}
+
+.banners-subtitulo {
+  font-size: 1.2rem;
+  color: #555;
+  margin: 30px 0 16px;
+}
+
+/* Card de subida */
+.banners-upload-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  max-width: 500px;
+}
+
+.banners-upload-card h3 {
+  color: #7f4c63;
+  margin-bottom: 16px;
+}
+
+.upload-label {
+  display: block;
+  cursor: pointer;
+  border: 2px dashed #997283;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 180px;
+  color: #997283;
+  gap: 8px;
+}
+
+.upload-placeholder span {
+  font-size: 2.5rem;
+}
+
+.upload-placeholder p {
+  font-size: 0.95rem;
+}
+
+.upload-preview {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background-color: #f9f0f3;
+  display: block;
+}
+
+.btn-subir {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-subir:hover {
+  background: #7f4c63;
+}
+
+.btn-subir:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.upload-mensaje {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Grid de banners */
+.banners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+}
+
+.banner-card {
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: opacity 0.3s;
+}
+
+.banner-card.inactivo {
+  opacity: 0.5;
+}
+
+.banner-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-card-acciones {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 14px;
+  gap: 8px;
+}
+
+.btn-toggle {
+  flex: 1;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-toggle.activo {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.btn-toggle.inactivo {
+  background-color: #fce4ec;
+  color: #c62828;
+}
+
+.btn-eliminar {
+  flex: 1;
+  padding: 7px 10px;
+  background-color: #fce4ec;
+  color: #c62828;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-eliminar:hover {
+  background-color: #ef9a9a;
+}
+
+.sin-banners {
+  color: #999;
+  font-style: italic;
+}

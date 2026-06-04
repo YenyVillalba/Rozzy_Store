@@ -1,0 +1,41 @@
+.app-container {
+  padding: 0px;
+  min-height: 100vh;
+background: linear-gradient(to bottom, #efbdcc, #f1e5e5, #fffafa);
+font-family: sans-serif;}
+
+/* ── Botón volver al panel (global para todas las páginas admin) ── */
+.btn-volver-panel {
+  background: none;
+  border: 2px solid #732f4e;
+  color: #732f4e;
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.btn-volver-panel:hover {
+  background: #732f4e;
+  color: white;
+}
+
+.pedidos-header,
+.reportes-header,
+.banners-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.pedidos-header h2,
+.reportes-header h2,
+.banners-header .banners-titulo {
+  margin: 0;
+  flex: 1;
+}

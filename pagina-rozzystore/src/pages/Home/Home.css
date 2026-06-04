@@ -1,0 +1,129 @@
+.home-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.fondo-general {
+ background: transparent;
+  
+}
+
+.contenedor-principal {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+ }
+
+
+
+.category-grid {
+display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 40px;; /* espacio horizontal y vertical entre tarjetas */
+  justify-content: center;
+  max-width: 1000px; /* Límite de ancho para que no se estiren demasiado */
+  margin: 0 auto;
+  padding: 0 20px; /* Espacio lateral en pantallas pequeñas */
+  box-sizing: border-box;
+}
+
+.product-grid {
+display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 40px;
+justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.banner-bienvenida {
+  text-align: center;
+   margin-bottom: 10px;
+  
+}
+
+.banner-bienvenida h2 {
+  color: #7f4c63;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+.banner-bienvenida p {
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.banner-bienvenida h1,
+.banner-bienvenida h2 {
+  color: #7f4c63;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+.titulo-seccion {
+  font-size: 1.8rem;
+  color: #7f4c63; /* rosado oscuro, como tu estilo */
+  font-weight: bold;
+  text-align: center;
+  margin: 30px 0 20px;
+
+}
+
+.titulo-seccion-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+.seccion-productos {
+  margin-top: 40px;
+  margin-bottom: 60px; 
+}
+
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 2rem;
+  }
+
+  .home-subtitle,
+  .banner-bienvenida p {
+    font-size: 1rem;
+  }
+
+  .banner-bienvenida h1,
+  .banner-bienvenida h2 {
+    font-size: 1.2rem;
+  }
+
+  .titulo-seccion {
+    font-size: 1.5rem;
+  }
+
+  .category-grid,
+  .product-grid {
+    gap: 20px;
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-title {
+    font-size: 1.8rem;
+  }
+
+  .home-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .banner-bienvenida p {
+    font-size: 0.9rem;
+  }
+
+  .titulo-seccion {
+    font-size: 1.3rem;
+  }
+}

@@ -1,0 +1,43 @@
+.pedidos-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.tabla-pedidos {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-pedidos th {
+  background-color: #fff;
+  color: rgb( 15, 15, 15);
+  padding: 10px;
+  text-align: left;
+}
+
+.tabla-pedidos tr:nth-child(even) {
+  background-color: #f9f9f9; /* Color gris claro para las filas pares */
+}
+
+.tabla-pedidos tr:nth-child(odd) {
+  background-color: #ebbcd0; /* Blanco para las filas impares */
+}
+
+.tabla-pedidos td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabla-pedidos tr:hover {
+  background-color: #f1f1f1;
+}
+
+h2 {
+      font-size: 1.5rem;      /* equivalente a text-2xl */
+  font-weight: bold;
+  color: #a45c85;         /* gray-800 */
+  text-align: center;      /* centra el texto */
+  margin-bottom: 0.5rem;
+}

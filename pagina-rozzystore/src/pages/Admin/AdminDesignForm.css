@@ -1,0 +1,79 @@
+.admin-formulario {
+ margin:0px;
+ position: relative;
+  max-width: 700px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  top:80px;
+}
+
+.admin-formulario form input,
+.admin-formulario form select,
+.admin-formulario form textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+
+
+.variante-bloque {
+  background: #eed5dd;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.tallas-stock {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  gap: 10px;
+}
+
+.boton-admin {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63); /* color principal de Rozzy */
+  color: white;
+  padding: 10px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 10px 5px;
+   
+}
+
+.btn-crear-proveedor {
+   background: linear-gradient(135deg, #ac7e92, #7f4c63); /* color principal de Rozzy */
+  color: white;
+  padding: 10px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 10px;
+  margin-left: 40%;
+}
+
+.botones-finales  {
+  display: flex;            
+  justify-content: center;  
+  gap: 10px;                
+  margin-top: 20px;        
+}
+
+.boton-admin:hover {
+  background: #7f4c63;
+}
+
+.app-container {
+    padding: 20px;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #efbdcc, #f1e5e5, #fffafa);
+    font-family: sans-serif;}

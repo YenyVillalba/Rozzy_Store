@@ -1,0 +1,64 @@
+.admin-header {
+  text-align: center; /* Centra el título */
+  margin-bottom: 15px;
+  padding: 20px;
+  font-size: 20px;
+}
+
+.admin-header h2 {
+  color: #7f4c63; /* morado */
+  font-weight: bold;
+}
+
+.admin-panel {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 10px;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: row;
+   justify-content: center; /* Centrado horizontal */
+  align-items: center; /* Centrado vertical */
+  gap: 20px; /* Espacio entre tarjetas */
+  flex-wrap: wrap; /* Para que bajen si no caben en pantalla */
+  margin-top: 20px;
+}
+
+.admin-card {
+  padding: 12px ; /* Menos padding para que se vea más compacta */
+  border-radius: 10px;
+  background: linear-gradient(145deg, #ffffff, #f1f1f1); /* Fondo limpio y elegante */
+  color: #7f4c63; /* Texto oscuro para mejor contraste */
+  width: 120px; /* Tamaño fijo más pequeño */
+  height: 100px; /* Controla altura */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;}
+
+.admin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* Sombra más intensa al pasar */
+}
+
+.icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #7f4c63; /* Color de iconos */
+}
+
+.admin-card h2 {
+  font-size: 16px;
+  margin: 0;
+  color: #7f4c63;
+}

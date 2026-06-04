@@ -1,0 +1,14 @@
+# Node
+pagina-rozzystore/node_modules/
+pagina-rozzystore/.env
+pagina-rozzystore/build/
+
+# PHP / Apache logs
+*.log
+info.php
+api/v1/ver_bd.php
+api/v1/blog_datos_iniciales.sql
+
+# OS
+.DS_Store
+Thumbs.db

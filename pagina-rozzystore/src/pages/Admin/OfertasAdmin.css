@@ -1,0 +1,335 @@
+.ofertas-admin {
+  min-height: 100vh;
+  background: #f8f4f6;
+  padding: 24px;
+}
+
+/* ── Header ── */
+.oa-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.oa-header h1 {
+  flex: 1;
+  font-size: 1.5rem;
+  color: #7f4c63;
+  margin: 0;
+}
+
+.oa-btn-nuevo {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.oa-btn-nuevo:hover { opacity: 0.88; }
+
+/* ── Mensaje ── */
+.oa-mensaje {
+  background: #f0fff4;
+  border: 1px solid #9ae6b4;
+  color: #22543d;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ── Overlay formulario ── */
+.oa-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 30px 16px;
+  overflow-y: auto;
+}
+
+.oa-form {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  width: 100%;
+  max-width: 560px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.oa-form h2 {
+  font-size: 1.3rem;
+  color: #7f4c63;
+  margin: 0 0 20px;
+}
+
+/* ── Campos ── */
+.oa-campo {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.oa-campo label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.oa-campo label span {
+  font-weight: 400;
+  text-transform: none;
+  color: #aaa;
+  margin-left: 4px;
+}
+
+.oa-campo input,
+.oa-campo select {
+  border: 1.5px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.oa-campo input:focus,
+.oa-campo select:focus { border-color: #ac7e92; }
+
+/* ── Descuento wrap ── */
+.oa-descuento-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.oa-descuento-wrap input {
+  flex: 1;
+}
+
+.oa-pct-label {
+  font-size: 20px;
+  font-weight: 800;
+  color: #7f4c63;
+}
+
+/* ── Preview precio ── */
+.oa-precio-preview {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fff8f9;
+  border: 1px solid #f5c6d0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+.oa-precio-tachado {
+  font-size: 13px;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.oa-precio-nuevo {
+  font-size: 16px;
+  font-weight: 800;
+  color: #7f4c63;
+}
+
+.oa-ahorro {
+  font-size: 12px;
+  color: #22543d;
+  background: #f0fff4;
+  border-radius: 20px;
+  padding: 2px 10px;
+  font-weight: 600;
+}
+
+/* ── Fechas en fila ── */
+.oa-fechas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* ── Botones form ── */
+.oa-form-botones {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.oa-btn-guardar {
+  flex: 1;
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.oa-btn-guardar:disabled { opacity: 0.6; cursor: not-allowed; }
+.oa-btn-guardar:hover:not(:disabled) { opacity: 0.88; }
+
+.oa-btn-cancelar {
+  flex: 1;
+  background: #f0f0f0;
+  color: #555;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.oa-btn-cancelar:hover { background: #e5e5e5; }
+
+/* ── Tabla ── */
+.oa-tabla-wrap {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  overflow-x: auto;
+}
+
+.oa-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.oa-tabla thead tr {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+}
+
+.oa-tabla th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.oa-tabla tbody tr {
+  border-bottom: 1px solid #f5f5f5;
+  transition: background 0.15s;
+}
+
+.oa-tabla tbody tr:hover { background: #fdf0f4; }
+
+.oa-tabla td {
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+.oa-td-nombre {
+  font-weight: 600;
+  color: #2d2d2d;
+  max-width: 200px;
+}
+
+/* ── Badges ── */
+.oa-pct-badge {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border-radius: 20px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.oa-precio-oferta-tabla {
+  font-weight: 800;
+  color: #7f4c63;
+  display: block;
+  font-size: 14px;
+}
+
+.oa-precio-orig-tabla {
+  font-size: 11px;
+  color: #aaa;
+  text-decoration: line-through;
+  display: block;
+}
+
+.oa-estado {
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.oa-estado.activa {
+  background: #f0fff4;
+  color: #22543d;
+  border: 1px solid #9ae6b4;
+}
+
+.oa-estado.vencida {
+  background: #fff8e1;
+  color: #856404;
+  border: 1px solid #ffc107;
+}
+
+/* ── Acciones ── */
+.oa-acciones { display: flex; gap: 8px; }
+
+.oa-btn-editar {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.oa-btn-editar:hover { background: #dbeafe; }
+
+.oa-btn-eliminar {
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #fed7d7;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.oa-btn-eliminar:hover { background: #fed7d7; }
+
+/* ── Vacío / cargando ── */
+.oa-cargando { text-align: center; color: #999; padding: 40px; }
+.oa-vacio { text-align: center; padding: 60px 20px; color: #999; }
+
+@media (max-width: 600px) {
+  .ofertas-admin { padding: 16px; }
+  .oa-fechas { grid-template-columns: 1fr; }
+  .oa-td-nombre { max-width: 140px; }
+}
+
+.oa-estado.proxima {
+  background: #ebf8ff;
+  color: #2b6cb0;
+  border: 1px solid #90cdf4;
+}

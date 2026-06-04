@@ -1,0 +1,71 @@
+.devoluciones-container {
+  min-height: 100vh;
+ 
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.devoluciones-box {
+  background-color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.devoluciones-box h2 {
+  color: #d1345b;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.devoluciones-box h3 {
+  color: #b92e4b;
+  margin-top: 30px;
+  font-size: 1.3rem;
+}
+
+.devoluciones-box p {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+.whatsapp-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #25D366;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.whatsapp-link:hover {
+  text-decoration: underline;
+}
+
+.nota-final {
+  margin-top: 30px;
+  font-size: 0.95rem;
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .devoluciones-box {
+    padding: 30px 20px;
+  }
+
+  .devoluciones-box h2 {
+    font-size: 1.6rem;
+  }
+
+  .devoluciones-box p {
+    font-size: 1rem;
+  }
+}

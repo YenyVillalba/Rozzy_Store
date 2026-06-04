@@ -1,0 +1,211 @@
+/* src/pages/Login/Login.css */
+
+.login-container {
+  background-image: url('../../assets/images/fondologin.jpg');
+  background-size: cover;           /* Muy importante */
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100vw;                     /* Ancho total de la pantalla */
+  height: 100vh;                    /* Alto total de la pantalla */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 20px 25px;
+  text-align: center;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+  max-width: 350px;
+  width: 100%;
+  position: relative;
+  font-size: 0.8rem;
+}
+
+.login-logo {
+  width: 100px;
+  margin-bottom: 15px;
+  border-radius: 50%;
+}
+
+.login-box h2 {
+  color: #7f4c63;
+  margin-bottom: 20px;
+}
+
+.login-input {
+  position: relative;
+  margin-bottom: 15px;
+    width: 100%;
+
+}
+
+.login-input input {
+  width:100%;
+  padding: 10px 40px 10px 45px;
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.login-input input:focus {
+  border-color: #a45c85;
+  box-shadow: 0 0 5px rgba(164, 92, 133, 0.5);
+}
+
+.login-input .icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #888;
+  pointer-events: none;
+}
+
+.login-input .icon:first-child {
+  left: 10px;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #888;
+  cursor: pointer;
+}
+
+/* Botón de inicio de sesión */
+.login-button {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  margin-top: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-button:hover {
+  background: #7f4c63;
+  transform: scale(1.03);
+}
+
+/* Redes sociales */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  color: #333;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  background-color: #fff;
+}
+
+.google {
+  border-color: #ac7e92;
+  color: #ac7e92;
+}
+
+.facebook {
+  border-color: #4267B2;
+  color: #4267B2;
+}
+
+/* Enlace de registro */
+.register-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333;
+}
+
+.register-link-action {
+  color: #7f4c63;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.register-link-action:hover {
+  color: #a45c85;
+}
+
+
+@media (max-width: 480px) {
+  .login-box {
+    width: 90%;
+    padding: 25px 20px;
+  }
+
+  .login-logo {
+    width: 80px;
+    margin-bottom: 10px;
+  }
+
+  .login-box h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .login-input input {
+    padding: 10px 35px;
+    font-size: 15px;
+  }
+
+  .login-input .icon {
+    font-size: 16px;
+    left: 8px;
+  }
+
+  .password-toggle {
+    font-size: 16px;
+    right: 8px;
+  }
+
+  .login-button {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+
+  .social-btn {
+    font-size: 13px;
+    padding: 8px 10px;
+    gap: 5px;
+  }
+
+  .social-icons {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .register-link {
+    font-size: 13px;
+    margin-top: 10px;
+  }
+}

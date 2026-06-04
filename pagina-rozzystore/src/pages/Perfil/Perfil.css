@@ -1,0 +1,344 @@
+/* ── Panel flotante ── */
+.perfil-flotante {
+  position: fixed;
+  inset: 0;
+  z-index: 998;
+}
+
+.perfil-panel {
+  position: fixed;
+  top: 70px;
+  right: 12px;
+  width: 290px;
+  max-height: 80vh;
+  overflow-y: auto;
+  z-index: 999;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Avatar ── */
+.perfil-avatar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.perfil-avatar-circulo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #b35c7a, #732f4e);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.perfil-saludo {
+  font-size: 11px;
+  color: #999;
+  margin: 0;
+}
+
+.perfil-nombre {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin: 0;
+}
+
+/* ── Divider ── */
+.perfil-divider {
+  border: none;
+  border-top: 1px solid #f0f0f0;
+  margin: 10px 0;
+}
+
+/* ── Menú botones ── */
+.perfil-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.perfil-menu button {
+  background: none;
+  border: none;
+  padding: 9px 8px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  width: 100%;
+}
+
+.perfil-menu button:hover {
+  background: #fdf0f4;
+  color: #b35c7a;
+}
+
+.btn-cerrar-sesion {
+  color: #e53e3e !important;
+}
+
+.btn-cerrar-sesion:hover {
+  background: #fff5f5 !important;
+  color: #c53030 !important;
+}
+
+/* ── Contenido de sección ── */
+.perfil-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button.volver {
+  background: none;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: #732f4e;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+button.volver:hover { color: #b35c7a; }
+
+/* ── Sección datos ── */
+.seccion-datos h2,
+.seccion-pedidos h2,
+.seccion-mensajes h2 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #732f4e;
+  margin: 0 0 12px;
+}
+
+.dato-fila {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.dato-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dato-valor {
+  font-size: 13px;
+  color: #2d2d2d;
+}
+
+.btn-editar {
+  background: linear-gradient(135deg, #b35c7a, #732f4e);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 4px;
+  transition: opacity 0.2s;
+}
+
+.btn-editar:hover { opacity: 0.88; }
+
+/* ── Formulario editar ── */
+.form-grupo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.form-grupo label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.form-grupo input {
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-grupo input:focus { border-color: #b35c7a; }
+
+.form-botones {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.btn-guardar {
+  flex: 1;
+  background: linear-gradient(135deg, #b35c7a, #732f4e);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-guardar:disabled { opacity: 0.6; cursor: not-allowed; }
+.btn-guardar:hover:not(:disabled) { opacity: 0.88; }
+
+.btn-cancelar {
+  flex: 1;
+  background: #f5f5f5;
+  color: #555;
+  border: none;
+  border-radius: 8px;
+  padding: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-cancelar:hover { background: #eee; }
+
+.mensaje-exito {
+  background: #f0fff4;
+  color: #22543d;
+  border: 1px solid #9ae6b4;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+/* ── Pedidos ── */
+.lista-pedidos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pedido-item {
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fafafa;
+}
+
+.pedido-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.pedido-numero {
+  font-size: 13px;
+  font-weight: 700;
+  color: #2d2d2d;
+}
+
+.pedido-estado {
+  font-size: 10px;
+  font-weight: 700;
+  color: white;
+  padding: 3px 8px;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+.pedido-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 11px;
+  color: #666;
+}
+
+.pedido-direccion {
+  font-size: 11px;
+  color: #888;
+  margin: 4px 0 0;
+}
+
+.sin-pedidos {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.sin-pedidos p {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 12px;
+}
+
+.sin-pedidos button {
+  background: linear-gradient(135deg, #b35c7a, #732f4e);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cargando {
+  font-size: 13px;
+  color: #999;
+  text-align: center;
+  padding: 16px 0;
+}
+
+/* ── Mensajes ── */
+.sin-mensajes {
+  font-size: 13px;
+  color: #999;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .perfil-panel {
+    top: 60px;
+    right: 8px;
+    left: 8px;
+    width: auto;
+  }
+}

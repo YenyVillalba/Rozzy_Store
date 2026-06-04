@@ -1,0 +1,371 @@
+.blog-admin {
+  min-height: 100vh;
+  background: #f8f4f6;
+  padding: 24px;
+}
+
+/* ── Header ── */
+.blog-admin-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.blog-admin-header h1 {
+  flex: 1;
+  font-size: 1.5rem;
+  color: #7f4c63;
+  margin: 0;
+}
+
+.ba-btn-volver {
+  background: none;
+  border: 2px solid #7f4c63;
+  color: #7f4c63;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ba-btn-volver:hover { background: #7f4c63; color: white; }
+
+.ba-btn-nuevo {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.ba-btn-nuevo:hover { opacity: 0.88; }
+
+/* ── Mensaje éxito ── */
+.ba-mensaje {
+  background: #f0fff4;
+  border: 1px solid #9ae6b4;
+  color: #22543d;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* ── Overlay formulario ── */
+.ba-form-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 30px 16px;
+  overflow-y: auto;
+}
+
+.ba-form {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  width: 100%;
+  max-width: 620px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.ba-form h2 {
+  font-size: 1.3rem;
+  color: #7f4c63;
+  margin: 0 0 20px;
+}
+
+/* ── Campos ── */
+.ba-campo {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ba-campo label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.ba-campo label span {
+  font-weight: 400;
+  text-transform: none;
+  color: #aaa;
+  margin-left: 4px;
+}
+
+.ba-campo input,
+.ba-campo select,
+.ba-campo textarea {
+  border: 1.5px solid #e2e2e2;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+  resize: vertical;
+}
+
+.ba-campo input:focus,
+.ba-campo select:focus,
+.ba-campo textarea:focus {
+  border-color: #ac7e92;
+}
+
+/* ── Toggle estado ── */
+.ba-campo-inline {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+.ba-toggle {
+  border: 2px solid #ccc;
+  background: #f5f5f5;
+  color: #888;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.ba-toggle.activo {
+  border-color: #22543d;
+  background: #f0fff4;
+  color: #22543d;
+}
+
+/* ── Botones formulario ── */
+.ba-form-botones {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.ba-btn-guardar {
+  flex: 1;
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.ba-btn-guardar:disabled { opacity: 0.6; cursor: not-allowed; }
+.ba-btn-guardar:hover:not(:disabled) { opacity: 0.88; }
+
+.ba-btn-cancelar {
+  flex: 1;
+  background: #f0f0f0;
+  color: #555;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ba-btn-cancelar:hover { background: #e5e5e5; }
+
+/* ── Tabla ── */
+.ba-tabla-wrap {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  overflow-x: auto;
+}
+
+.ba-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ba-tabla thead tr {
+  background: linear-gradient(135deg, #ac7e92, #7f4c63);
+  color: white;
+}
+
+.ba-tabla th {
+  padding: 14px 16px;
+  text-align: left;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.ba-tabla tbody tr {
+  border-bottom: 1px solid #f5f5f5;
+  transition: background 0.15s;
+}
+
+.ba-tabla tbody tr:hover { background: #fdf0f4; }
+
+.ba-tabla td {
+  padding: 12px 16px;
+  color: #333;
+  vertical-align: middle;
+}
+
+.ba-td-titulo {
+  font-weight: 600;
+  max-width: 280px;
+}
+
+/* ── Badge categoría ── */
+.ba-cat-badge {
+  background: #fce4ec;
+  color: #b92e4b;
+  border-radius: 20px;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ── Estado botón ── */
+.ba-estado-btn {
+  border: none;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ba-estado-btn.pub {
+  background: #f0fff4;
+  color: #22543d;
+  border: 1px solid #9ae6b4;
+}
+
+.ba-estado-btn.bor {
+  background: #fff8e1;
+  color: #856404;
+  border: 1px solid #ffc107;
+}
+
+/* ── Botones acciones ── */
+.ba-acciones { display: flex; gap: 8px; align-items: center; }
+
+.ba-btn-editar {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ba-btn-editar:hover { background: #dbeafe; }
+
+.ba-btn-eliminar {
+  background: #fff5f5;
+  color: #c53030;
+  border: 1px solid #fed7d7;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.ba-btn-eliminar:hover { background: #fed7d7; }
+
+/* ── Estados vacío / cargando ── */
+.ba-cargando {
+  text-align: center;
+  color: #999;
+  padding: 40px;
+}
+
+.ba-vacio {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .blog-admin { padding: 16px; }
+  .ba-td-titulo { max-width: 160px; }
+}
+
+/* ── Input file visible ── */
+.ba-input-file {
+  border: 2px dashed #b35c7a;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 13px;
+  color: #7f4c63;
+  background: #fdf0f4;
+  cursor: pointer;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ba-input-file:hover {
+  background: #fce4ec;
+}
+
+/* ── Preview imagen ── */
+.ba-imagen-preview {
+  position: relative;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  max-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f9f0f4;
+}
+
+.ba-imagen-preview img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.ba-btn-quitar-img {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ba-btn-quitar-img:hover {
+  background: rgba(197,48,48,0.85);
+}
